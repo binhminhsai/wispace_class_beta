@@ -1,0 +1,57 @@
+Please implement the following UI/UX behavior and logic enhancements:
+
+1. Navigation
+* Add an "Exam Library" button on the header bar.
+* Clicking this navigates to /exam-library.
+
+2. /exam-library Page Layout
+Tabs:
+* Add 3 tabs:
+    * Task 1
+    * Task 2
+    * Full Exam
+Each tab should display relevant content based on selection, without full page reload.
+
+3. Filters and Search
+* Add a search bar with placeholder: "Search exams...", filtering tests by name or partial question text.
+Dropdown Filters:
+* Task 1 and Task 2:
+    * Filter by Question Type only (from the dropdown options used in the respective writing practice sections).
+    * Do not include topic filters.
+* Full Exam:
+    * Filter by source: Cambridge or Actual Test.
+✅ Show the selected filter option on the dropdown.
+
+4. Exam Card Display
+Each exam/test is shown as a card containing:
+* Title: (e.g., CAM 18 - TEST 1)
+* Question Type only (no topic)
+* Truncated Question Text (line-clamp to 2 lines initially)
+* Image placeholder (only for Task 1)
+* Start Practice button
+* Info icon ("i" in a circle) on top-right
+Hover Behavior:
+* When hovering over a card, expand or show full question smoothly (inline or tooltip).
+* For Full Exam, show full question separately for Task 1 and Task 2 areas depending on mouse hover.
+
+5. Card Click & Popup Behavior
+✅ Trigger:
+* Clicking either the card or the info icon will open a popup/modal.
+✅ Popup Content:
+* For Task 1:
+    * Show image (can be empty placeholder for now, as shown in Image 1).
+    * Show question type
+    * Show full question
+* For Task 2:
+    * Only show question type
+    * Show full question
+    * (No topic and no image)
+
+6. Start Practice Button Navigation
+When user clicks Start Practice:
+* If it's a Task 1 or Task 2 test:
+    * Navigate to the writing practice page where users actually write answers (image 2).
+    * Do not go to the test creation/editor page.
+    * Before navigating, show a brief loading screen/page.
+* If it's a Full Exam test:
+    * Navigate to the Virtual Exam interface.

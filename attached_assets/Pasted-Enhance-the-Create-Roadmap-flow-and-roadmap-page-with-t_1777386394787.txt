@@ -1,0 +1,98 @@
+Enhance the Create Roadmap flow and /roadmap page with the following behaviors and UI updates. Strictly follow the existing design system and do not modify unrelated logic.
+1. Create Roadmap Modal Updates
+1.1 “Cá nhân” (Individual) Selection
+When user selects “Cá nhân”:
+Allow selecting multiple students
+Reuse the exact interaction pattern from “Thêm học viên” in /class-progress:
+Multi-select dropdown
+Display selected students as tags/chips
+Allow removing selected students
+1.2 Loading State After Submit
+When user clicks “Tạo”:
+Show a loading screen for 3 seconds
+Display message:
+“Đang tạo roadmap dựa theo thông tin cung cấp”
+After 3 seconds:
+Navigate to /roadmap
+1.3 Success Popup
+At the same time after navigation, show a popup with:
+Content (DO NOT MODIFY):
+“Đã tạo roadmap thành công. Bạn có thể xem lại hoặc điều chỉnh roadmap tại trang thông tin lớp hoặc Progress Tracking của học viên”
+Below content:
+Interactive checkbox:
+“Không hiển thị lại thông báo này”
+Button:
+“Đã hiểu” → closes popup
+1.4 Session-based Button Behavior
+Within the same session, after a roadmap is successfully created:
+Case 1: From /class-progress
+If user previously selected “Lớp”:
+Replace button “Tạo roadmap” → “Xem roadmap”
+On click → navigate to /roadmap
+Case 2: From Progress Tracking
+If user selected “Cá nhân”:
+Replace button “Tạo roadmap” → “Xem roadmap”
+On click → navigate to /roadmap
+2. /roadmap Page Updates
+2.1 Left Navigation Cards
+The 3 cards on the left:
+Must be clickable
+On click → scroll to corresponding section on the right
+Left panel must be sticky (always visible in viewport)
+2.2 Section “Thông tin”
+Display values based on user selections from the Create Roadmap modal
+Ensure correct mapping of all selected inputs
+2.3 Module Item Interaction
+Each lesson line (e.g. “Tổng quan về IELTS Writing và Task 1”):
+Add hover state with underline
+2.4 Progress Card UI Adjustments
+Move label “Bạn đang ở module:” slightly left-aligned relative to the progress card
+Update progress card style:
+Background: white
+Border: dark blue (main page color)
+2.5 Section “Áp dụng”
+If user selected “Lớp”:
+Display:
+“Áp dụng cho các học viên lớp 2 - 4 - 6”
+If user selected “Cá nhân”:
+Display:
+“Áp dụng cho [n] học viên”
+On hover:
+Show tooltip listing all selected students
+2.6 Phase Collapse Toggle
+Replace arrow icon with text-based toggle:
+State	Display
+Expanded	“Ẩn”
+Collapsed	“Xem chi tiết”
+Must behave as a toggle button controlling collapse
+3. Edit Mode (“Chỉnh sửa”)
+When user clicks “Chỉnh sửa”:
+3.1 Section “Thông tin”
+Convert inputs into editable fields:
+Use dropdowns for all options
+EXCEPT:
+Date → keep date picker
+Study time → keep stepper input
+3.2 Section “Áp dụng”
+Same behavior as Create Modal:
+“Lớp” → class dropdown
+“Cá nhân” → student multi-select + search
+3.3 Chunk / Module Editing
+Hide progress card
+Each lesson row:
+Add delete button on the right
+At the end of each chunk:
+Add row:
+“Thêm tài liệu học tập”
+On click:
+Allow user to upload file from local machine
+4. Constraints
+Do NOT change:
+Existing content text
+Layout structure outside described changes
+Must strictly follow:
+Existing design system (same as /assignment-detail)
+Ensure consistent UX across all states:
+Create
+View
+Edit

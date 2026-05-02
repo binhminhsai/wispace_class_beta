@@ -1,0 +1,77 @@
+Refine the “Điểm” (Score) column UI to ensure consistent alignment and improve visual styling.
+1. Fix Alignment Issue (IMPORTANT)
+Current issue:
+Rows with missing teacher score (-) are visually misaligned compared to other rows
+Requirements:
+All score cells must have consistent horizontal alignment
+The position of:
+Teacher score (left)
+Dot separator (center)
+AI score (right)
+must stay fixed across all rows
+✅ Implementation guideline:
+Use a flex layout with fixed structure, NOT content-based spacing
+Example structure:
+[ GV_score ]   [ dot ]   [ AI_score ]
+Apply:
+Fixed gap between elements (e.g. gap: 8px)
+Center alignment: justify-content: center
+Ensure - takes same visual width as numbers
+✅ Critical detail:
+Replace - with a fixed-width placeholder
+Options:
+Use "–" (en dash) instead of -
+OR wrap value in a fixed-width container:
+min-width equal to typical score width (e.g. width of “8.5”)
+2. Dot Separator Styling
+Update the separator dot between scores:
+Current:
+Too small
+Neutral color
+Update to:
+Size: at least 2x current size (e.g. 6px → 12px)
+Shape: perfect circle
+Color: use primary dark blue from design system
+👉 Suggested color:
+#183A68 (from your primary palette)
+Style:
+width: 12px;
+height: 12px;
+border-radius: 50%;
+background-color: #183A68;
+3. Score Styling (keep consistent)
+Teacher score:
+Color: #17B26A
+Font-weight: 500–600
+AI score:
+Color: #F79009
+Font-weight: 400
+Missing teacher score:
+Display: –
+Color: neutral grey (e.g. #A0A0AB)
+4. Spacing & Alignment
+Entire score group should be:
+Horizontally centered in the cell
+Vertically centered
+Maintain consistent spacing:
+gap: 8px or 10px between elements
+5. Example (Final Expected UI)
+9.0   ●   8.5
+8.5   ●   8.0
+–     ●   8.0   ← perfectly aligned with rows above
+6. Technical Recommendation
+Create a reusable component:
+ScoreCell
+Structure:
+<div class="score-cell">
+  <span class="gv-score">...</span>
+  <span class="dot"></span>
+  <span class="ai-score">...</span>
+</div>
+Avoid inline text rendering like:
+"8.5 • 8.0"
+👉 This causes alignment inconsistency
+7. Do NOT
+Do not rely on text spacing or string formatting
+Do not let content length affect layout
+Do not use different font sizes between rows

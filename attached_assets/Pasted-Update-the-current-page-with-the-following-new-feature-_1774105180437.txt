@@ -1,0 +1,83 @@
+Update the current page with the following new feature and constraints. Do not modify anything outside of what is specified.
+1. Add New Button
+Add a new button “Tạo bài tập” to the left of the “Thêm học viên” button.
+When clicked, it must open a modal that matches the provided design.
+2. Modal Behavior
+The modal must have a fixed size.
+If content overflows:
+Add a thin scrollbar
+Allow scrolling using the mouse wheel
+Do not resize the modal dynamically.
+3. “Hình thức” Field
+Provide a dropdown with 2 options:
+“Bài tập”
+“Bài thi”
+4. “Tự tạo đề” Tab Logic (IMPORTANT)
+Behavior depends on selected Loại bài:
+If Task 1:
+Show:
+Input for đề bài
+Upload area for ảnh minh hoạ
+If Task 2:
+Show:
+Input for đề bài only
+Do NOT show image upload
+If Full Exam:
+Show 2 sections:
+Task 1:
+Input đề bài
+Image upload
+Task 2:
+Input đề bài only
+5. “Danh sách lớp” Dropdown
+Options must include:
+“Lớp 2 - 4 - 6”
+“Lớp luyện thi”
+“Lớp 3 - 5 - 7”
+“Tất cả”
+After selection:
+Display selected items as tags next to the dropdown
+Each tag must have an “X” button to remove it
+6. Required Fields
+All fields are required, except:
+“Lưu ý cho học viên”
+“Cho phép nộp muộn”
+“Cho xem hướng dẫn từ AI”
+“Ngày mở bài tập”
+“Hạn nộp bài tập”
+7. “Ngày mở bài tập” (Start Time)
+Default values:
+Date = current date
+Time = 20:00
+Behavior:
+Clicking date → opens date picker
+Clicking time → opens time picker
+8. “Hạn nộp bài tập” (Deadline)
+Default values:
+Date = current date + 7 days
+Time = 23:00
+Behavior:
+Date → date picker
+Time → time picker
+9. “Thời gian làm bài” (Duration)
+Default values based on Loại bài:
+Task 1 → 20 phút
+Task 2 → 40 phút
+Full Exam → 60 phút
+Dropdown options must include:
+“20 phút”
+“40 phút”
+“60 phút”
+“30 phút”
+“Không giới hạn”
+10. Consistency Rules
+Maintain full consistency with the existing UI:
+Same color system
+Same spacing
+Same component styles
+Do not introduce new design patterns
+11. Goal
+Create a fully functional modal for creating assignments/tests with:
+Clear conditional logic
+Clean UX
+Strict adherence to the existing design system

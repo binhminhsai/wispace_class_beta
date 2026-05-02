@@ -1,0 +1,41 @@
+Please highlight the following four specific sentences in the improved essay. Each sentence corresponds to one IELTS Writing Task 2 criterion. Use a background highlight color for each sentence, and make sure the color matches the type it represents, according to the mapping below.
+Color codes to apply:
+TR (Task Response): #ccf2ff
+CC (Coherence & Cohesion): #ccf2ff
+LR (Lexical Resource): #e9d5ff
+GRA (Grammatical Range & Accuracy): #fef9c3
+Sentences to highlight and their associated type:
+Sentence:
+"This essay will explore both perspectives before presenting my own viewpoint."
+Type: TR (Task Response)
+Highlight background color: #ccf2ff
+Sentence:
+"These platforms facilitate the sharing of personal experiences through photos, messages, and status updates, thereby nurturing a continuous sense of connection."
+Type: CC (Coherence & Cohesion)
+Highlight background color: #ccf2ff
+Sentence:
+"We should adopt a balanced approach, utilizing technology as a tool to supplement rather than substitute genuine human connection."
+Type: LR (Lexical Resource)
+Highlight background color: #e9d5ff
+Sentence:
+"Moreover, for individuals who are introverted or socially anxious, online environments offer a low-pressure space to form meaningful connections that may otherwise be difficult to establish in face-to-face settings."
+Type: GRA (Grammatical Range & Accuracy)
+Highlight background color: #fef9c3
+When the user hovers over each highlighted sentence, display a tooltip with the following content for each one.
+Tooltip for sentence 1 (TR):
+Type: Task Response
+Original fragment: "This essay will talk about both sides."
+Reason: Câu này được cải thiện để làm rõ mục tiêu bài viết bằng cách sử dụng ngôn ngữ học thuật chính xác hơn. Thay vì nói một cách chung chung và không chính thức (“talk about”), phiên bản nâng cấp thể hiện rõ ràng rằng bài viết sẽ phân tích hai quan điểm và đưa ra lập luận cá nhân, giúp đáp ứng đầy đủ yêu cầu đề bài.
+Tooltip for sentence 2 (CC):
+Type: Coherence & Cohesion
+Original fragment: "Also, we can see their photos and know about their life. Also, we can make new friends online."
+Reason: Câu gốc lặp lại từ nối “Also” và các ý rời rạc. Phiên bản cải thiện liên kết các ý trong một cấu trúc mạch lạc, sử dụng từ nối học thuật để tăng độ trôi chảy và tính logic cho đoạn văn.
+Tooltip for sentence 3 (LR):
+Type: Lexical Resource
+Original fragment: "Technology should help us, not replace real human connection."
+Reason: Phiên bản cải thiện sử dụng từ vựng học thuật và chính xác hơn như “supplement”, “substitute”, và “genuine human connection”, thể hiện vốn từ phong phú và khả năng diễn đạt linh hoạt.
+Tooltip for sentence 4 (GRA):
+Type: Grammatical Range & Accuracy
+Original fragment: "This is very good for people who are shy or don't have many friends in real life."
+Reason: Câu được mở rộng với cấu trúc ngữ pháp phức như mệnh đề quan hệ, cụm phân từ và cách diễn đạt trang trọng, thể hiện phạm vi và độ chính xác ngữ pháp ở band cao.
+Make sure the tooltip appears when the user hovers over the highlighted sentence and disappears on mouse leave. Tooltip content should retain the exact formatting and line breaks as shown above.

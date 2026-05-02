@@ -1,0 +1,70 @@
+Update the existing “Create Assignment” modal with the following changes. Do not modify anything outside of what is specified.
+1. “Đề ngẫu nhiên” Tab Enhancement
+Keep the existing text:
+“Hệ thống sẽ tự động chọn đề ngẫu nhiên phù hợp với loại bài.”
+Add a selectable list of question types below, based on selected Loại bài:
+If Task 1:
+Line Graph
+Bar Chart
+Pie Chart
+Table
+Map
+Process Diagram
+Multiple Graphs
+If Task 2:
+Opinion
+Discussion
+Problem - Solution
+Advantage - Disadvantage
+Two-part Question
+If Full Exam:
+Show all options from both Task 1 and Task 2
+These should be displayed as selectable options (checkbox or multi-select tags).
+2. Modal Layout Adjustments
+Slightly increase the modal width
+Reduce the top spacing between the “Nội dung” section and the top border of the modal
+3. Tab UI Adjustment
+“Tự tạo đề” and “Đề ngẫu nhiên” must be styled as:
+Two separate buttons (toggle buttons)
+Not inside a shared container/tab box
+4. Input Placeholder Text
+In “Đề bài” field:
+Add placeholder:
+“Nhập nội dung đề”
+Rename “Tên bài tập” → “Tên”
+In “Tên” field:
+Add placeholder:
+“Nhập tên cho bài tập / bài thi được giao”
+5. Dropdown Design Consistency
+Update the design of these dropdowns to match “Áp dụng cho lớp”:
+“Loại bài”
+“Hình thức”
+“Thời gian làm bài”
+Must have:
+Same style
+Same spacing
+Same interaction pattern
+6. “Áp dụng cho lớp” Logic Update
+If user selects “Tất cả”:
+Automatically select all other class options
+Display them as selected
+Do NOT display “Tất cả” as a selected tag
+7. Field Renaming
+“Ngày mở bài tập” → “Ngày mở”
+“Hạn nộp bài tập” → “Hạn nộp”
+8. Date Validation Rule
+Add validation:
+“Hạn nộp” cannot be earlier than “Ngày mở”
+Prevent invalid selection or show an error state
+9. Consistency Rules
+Maintain full consistency with:
+Existing UI design
+Color palette
+Typography
+Component system
+Do not introduce new design styles or patterns
+10. Goal
+Improve the modal by:
+Making it more flexible and intuitive
+Enhancing task selection logic
+Keeping UI clean, consistent, and aligned with the system

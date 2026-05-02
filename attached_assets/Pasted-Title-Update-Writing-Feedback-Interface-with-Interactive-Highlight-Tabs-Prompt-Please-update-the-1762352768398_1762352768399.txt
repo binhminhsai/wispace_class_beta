@@ -1,0 +1,34 @@
+Title: Update Writing Feedback Interface with Interactive Highlight & Tabs
+Prompt:
+Please update the feedback UI for the IELTS Writing interface based on the attached wireframe.
+Requirements:
+1. Tab Structure (Preserve)
+Keep the tab bar for 4 assessment criteria at the top:
+Task Achievement
+Cohesion & Coherence
+Lexical Resource
+Grammatical Range & Accuracy
+2. Move Question Above Feedback
+Move the "Question" block (i.e. writing prompt) to appear above the feedback section instead of below or outside. It should be styled in a way that clearly distinguishes it from user response and feedback.
+3. Remove Grammar Checker Block
+Remove the entire Grammar Checker section currently in the interface, including any UI elements, labels, or backend calls related to grammar correction.
+4. Feedback Layout: Card Style per Category
+Each tab (e.g., Task Achievement) should contain the following 4 sections in a card-style layout:
+📌 Detailed Feedback
+✅ Strengths
+⚠️ Areas for Improvement
+🎯 Reason for Band X
+Each section is a container/card with light background and colored titles.
+5. Highlighting Mechanism Between Essay & Feedback
+Add interactive sentence highlighting as follows:
+Highlight problematic sentences in the user's essay (e.g., light blue, light green).
+Each highlighted sentence should be linked to its corresponding comment card in the "Detailed Feedback" section.
+When a user clicks on a highlighted sentence, the matching feedback card in "Detailed Feedback" should:
+scroll into view
+be visually highlighted (e.g., border glow or soft flash)
+Similarly, when a user clicks a feedback comment, the associated sentence in the essay should be highlighted or underlined more boldly (e.g., temporary glow or underline).
+💡 You may use a simple data-id attribute system to map each feedback item to its target sentence.
+6. Color & Style Notes
+Keep the current #1fb2aa border as the primary accent color.
+Use matching highlight colors for sentences: e.g., #c6f1ee or #d7f9f7.
+Use subtle animation for transitions (fade/scroll) to improve UX.

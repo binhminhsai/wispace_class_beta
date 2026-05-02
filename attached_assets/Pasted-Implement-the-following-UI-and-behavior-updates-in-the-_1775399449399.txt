@@ -1,0 +1,121 @@
+Implement the following UI and behavior updates in the project:
+
+### 1. Assignment Creation Modal
+
+* In the **Create Assignment Modal**, right below the textarea where the assignment content is entered:
+
+  * Add a **checkbox** with interactive label text:
+
+    * “Cho học viên xem trước đề”
+  * The checkbox and label should be clickable (clicking text toggles checkbox)
+
+---
+
+### 2. Header Updates
+
+* In the **header/navbar**:
+
+  * Move the **Login button slightly to the right**
+  * Add a **notification bell icon** to the left of the Login button
+
+---
+
+### 3. Notification Dropdown
+
+* When clicking the bell icon:
+
+  * Show a **dropdown menu** (UI only needs to be clean, modern, and similar to common notification dropdowns)
+  * Populate all data from `/your-assignment`
+
+#### Each notification item should include:
+
+* Left side:
+  * Title: “Bạn có bài tập mới” or “Bạn có bài thi mới”
+  * Assignment name
+  * “Ngày mở” and “Hạn nộp”
+* Right side:
+  * A **read/unread toggle icon** (similar to Gmail behavior)
+
+    * Clicking toggles read/unread state
+
+---
+
+### 4. Click Notification → Open Assignment Modal
+
+* When clicking any notification:
+
+  * Open **AssignmentModal** from `/your-assignment`
+  * IMPORTANT:
+
+    * Copy the AssignmentModal code from `/your-assignment`
+    * Place it below the notification implementation
+
+---
+
+### 5. Update Assignment Modal Content
+
+Inside the AssignmentModal:
+
+#### Add a new section:
+
+* Place it **below “Đề”**
+* Section title: “Thông tin”
+* Include:
+
+  * “Ngày mở”
+  * “Hạn nộp”
+  * “Thời gian làm bài”
+
+---
+
+### 6. Conditional UI Based on Assignment Status
+
+Below the “Thông tin” section, display different UI depending on status:
+
+#### Case 1: “Chưa làm”
+
+* No note displayed
+* Show button: “Làm bài”
+
+#### Case 2: “Nộp muộn”
+
+* Show note:
+
+  * “Bạn đã nộp muộn so với thời hạn. Bạn có muốn xem kết quả không?”
+* Replace button “Làm bài” → “Xem kết quả”
+* On click:
+
+  * Navigate to grading/feedback page
+
+#### Case 3: “Đã nộp”
+
+* Show note:
+
+  * “Bạn đã nộp bài. Bạn có muốn xem kết quả không?”
+* Replace button “Làm bài” → “Xem kết quả”
+* On click:
+
+  * Navigate to grading/feedback page
+
+#### Case 4: “Quá hạn”
+
+* Show note:
+
+  * “Đã quá thời hạn nộp bài, bạn không thể làm bài được nữa.”
+* Disable the “Làm bài” button
+
+---
+
+### 7. Data Source
+
+* ALL data used in the notification dropdown and modal must be fetched from:
+
+  * `/your-assignment`
+
+---
+
+### Notes
+
+* Keep UI clean and consistent with existing design
+* Ensure smooth interactions (dropdown toggle, modal open, state updates)
+* Maintain clear separation of components

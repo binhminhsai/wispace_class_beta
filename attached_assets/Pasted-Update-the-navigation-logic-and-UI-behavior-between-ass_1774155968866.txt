@@ -1,0 +1,170 @@
+Update the navigation logic and UI behavior between **/assignment_management** and **/assignment-detail** as follows:
+
+---
+
+## 🔀 1. Row Click Behavior (IMPORTANT)
+
+In **/assignment_management**:
+
+### When user clicks a row:
+
+* If assignment type = **“Đề của bạn”**
+  → Navigate to:
+
+```
+/assignment-detail
+```
+
+→ Display the existing **“Đề của bạn” section** (essay prompt as currently implemented)
+
+---
+
+* If assignment type = **“Đề ngẫu nhiên”**
+  → ALSO navigate to:
+
+```
+/assignment-detail
+```
+
+👉 BUT the content of the section below the header MUST CHANGE to match the provided wireframe
+
+---
+
+## 🔄 2. Dynamic Section Rendering in /assignment-detail
+
+Replace ONLY the section:
+
+```
+“Đề của bạn”
+```
+
+👉 with:
+
+```
+“Đề ngẫu nhiên”
+```
+
+All other parts of the page MUST remain EXACTLY the same:
+
+* Header (Lớp, Tên bài tập, Thời gian, etc.)
+* Icons
+* Table
+* Search
+* Pagination
+* Layout & spacing
+
+---
+
+## 🧩 3. “Đề ngẫu nhiên” Section UI
+
+### Title:
+
+```
+Đề ngẫu nhiên
+```
+
+### Description text:
+
+```
+Các học viên trong lớp được nhận ngẫu nhiên các dạng đề mà bạn đã chọn
+```
+
+---
+
+## ✅ 4. Checkbox Lists (READ-ONLY)
+
+### General rules:
+
+* All checkboxes must be:
+
+  * ✅ Checked by default
+  * 🚫 Disabled (non-interactive)
+* User CANNOT click or change them
+
+---
+
+### Task-based rendering logic:
+
+#### If assignment type = **Task 1**
+
+Show ONLY Task 1 options:
+
+* Line graph
+* Table
+* Pie chart
+
+---
+
+#### If assignment type = **Task 2**
+
+Show ONLY Task 2 options:
+
+* Opinion
+* Discussion
+* Two-part question
+
+---
+
+#### If assignment type = **Full Exam**
+
+Show BOTH sections:
+
+**Task 1:**
+
+* Line graph
+* Table
+* Pie chart
+
+**Task 2:**
+
+* Opinion
+* Discussion
+* Two-part question
+
+---
+
+## 🧱 Layout Requirements
+
+* Keep same spacing as wireframe
+* Task label (e.g., “Task 1:”) on the left
+* Checkbox items displayed inline (horizontal)
+* Use consistent spacing between items
+* Use `neutral-grey` for labels
+
+---
+
+## ⚙️ Implementation Suggestion
+
+Pass assignment type via route state or params:
+
+```js
+navigate("/assignment-detail", {
+  state: {
+    type: "random" // or "personal"
+    taskType: "task1" | "task2" | "full"
+  }
+})
+```
+
+Then conditionally render:
+
+```js
+if (type === "random") {
+  renderRandomSection(taskType)
+} else {
+  renderPersonalSection()
+}
+```
+
+---
+
+## ❗ FINAL REQUIREMENTS
+
+* Only the middle section changes
+* Everything else must remain pixel-perfect
+* Checkbox UI must look real but be disabled
+* Match the provided wireframe exactly
+
+---
+
+If anything conflicts → prioritize visual match with the wireframe.

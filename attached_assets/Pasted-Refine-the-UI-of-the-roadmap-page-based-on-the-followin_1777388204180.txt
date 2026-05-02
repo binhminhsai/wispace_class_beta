@@ -1,0 +1,77 @@
+Refine the UI of the /roadmap page based on the following requirements. Ensure all updates strictly follow the existing design system and do not alter unrelated logic or content.
+1. Layout & Spacing
+1.1 Expand Content Width
+Increase the width of both:
+Left sidebar (phase navigation)
+Right content area
+Reduce excessive left/right margins so the layout better utilizes the full screen width
+Maintain balanced spacing and responsiveness
+1.2 Align Left Sidebar
+Move the left sidebar upward so it is vertically aligned with the section containing “Áp dụng” on the right
+1.3 Page Background
+Change the global background color of /roadmap page (outside all cards) to:
+#eaf2fd
+2. Left Sidebar (Phase Cards)
+2.1 Default State
+Ensure all phase cards (Phase 1, 2, 3) have consistent styling
+Remove the darker background currently applied to Phase 1
+2.2 Active / Selected State
+When a phase is:
+Selected OR
+Currently in viewport (active section)
+→ Apply highlight style:
+Background color: #fffaeb
+Border color: #fec84b
+3. Right Content – Phase Interaction
+3.1 Highlight Active Content Cards
+When a corresponding phase/chunk is selected:
+Apply a clear floating effect:
+Subtle shadow
+Slight elevation (visual emphasis)
+4. Section “Thông tin”
+Display all 4 data points in a single horizontal row
+Ensure:
+Proper spacing
+Alignment consistency
+Responsive behavior if screen shrinks
+5. Progress Card
+Reduce the border color intensity (make it lighter/subtle)
+Keep existing structure unchanged
+6. Phase Header Enhancement
+Within the same container that displays:
+“Phase 1: …”
+Add two additional sections, aligned left and right:
+Left Side: “Mục đích”
+Display EXACT content:
+- 5.0 overall
+- Nắm được kiến thức căn bản về yêu cầu của IELTS Writing, phân biệt các dạng bài và cách xử lý
+- Các mẫu câu/kiến thức ngữ pháp và từ vựng phổ biến trong task 1 và task 2, theo từng dạng khác nhau
+Right Side: “Tổng quan nội dung”
+Display EXACT content:
+- Tổng quan Writing task 1, hướng dẫn viết Introduction & Overview
+- Mô tả điểm dữ liệu và xu hướng (task 1 dynamic)
+- Sắp xếp bố cục bài viết task 1 dynamic
+- Task 1 static và multiple chart
+- Tổng quan về task 2, cách lập luận PEEL (Advantage Disadvantage)
+- Bố cục bài task 2 và cách tiếp cận Advantage Disadvantage
+- Cách tiếp cận task 2 2-part question
+- Cách tiếp cận Maps
+- Cách tiếp cận task 2 Agree Disagree
+- Cách tiếp cận task 2 Discuss both views
+- Cách tiếp cận Process
+Visibility Rule
+These two sections:
+ONLY appear when the phase is expanded (“Xem chi tiết”)
+Hidden when collapsed
+7. Typography
+Increase the font size of the main title:
+“Roadmap”
+Ensure it has stronger visual hierarchy compared to other text
+8. Constraints
+Do NOT:
+Modify any existing content text
+Change layout structure beyond specified adjustments
+MUST:
+Follow design system used in /assignment-detail
+Maintain consistency across all UI elements
+Ensure responsive behavior

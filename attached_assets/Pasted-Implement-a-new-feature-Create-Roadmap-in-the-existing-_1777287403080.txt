@@ -1,0 +1,71 @@
+Implement a new feature “Create Roadmap” in the existing system.
+1. Add CTA Buttons
+On /class-progress
+Add a button “Tạo roadmap”
+Position: to the left of the “Tạo bài tập” button
+On Progress Tracking
+Add a button “Tạo roadmap”
+Position: top-right corner of the page
+2. Create Roadmap Modal (based on provided Image 1)
+When user clicks “Tạo roadmap”, open a modal with the following requirements:
+General
+The modal contains 5 questions
+All questions are required
+Disable the “Tạo” (Create) button until all fields are completed
+Question 2 – Info Tooltip
+Add an info icon at the end of Question 2 label
+On hover, show tooltip with EXACT content below (do not modify text):
+Yếu: Chưa nắm vững nhiều kiến thức ngữ pháp và từ vựng cơ bản. Khó viết được các câu dài, chứa nhiều thông tin do không có từ vựng hoặc không biết sử dụng cấu trúc ngữ pháp nào.  
+Trung bình: Nắm vững lý thuyết ngữ pháp và các từ vựng cơ bản nhưng thi thoảng còn quên hoặc nhầm lẫn. Có thể viết các câu dài, nhưng mất nhiều thời gian suy nghĩ, thường xuyên bí từ và mắc lỗi ngữ pháp.  
+Tốt: Nắm vững các lý thuyết ngữ pháp nâng cao như đảo ngữ, câu điều kiện, phân biệt được sắc thái khác nhau của các từ mang nét nghĩa tương đồng. Có thể viết các câu dài, ít gặp tình trạng bí từ và chỉ thi thoảng sai ngữ pháp do sơ suất.
+Question 3 – Date Picker
+Use a date picker input
+Users can only select dates greater than or equal to the current date
+Disable all past dates
+Question 4 – Time Selector
+Input includes increase/decrease navigation buttons
+Value range: 1 hour → 10 hours
+Step: 1 hour
+Behavior:
+If current value = 10 and user presses increase → reset to 1
+If current value = 1 and user presses decrease → reset to 10
+Question 5 – Scope Selection
+Case 1: Accessed from /class-progress
+Show 2 radio options:
+“Lớp” (default selected)
+“Cá nhân”
+Behavior:
+If “Lớp” → show dropdown of class list
+If “Cá nhân” → show dropdown of student list + search field to filter students
+Case 2: Accessed from Progress Tracking
+Show only 1 option:
+“Cá nhân” (pre-selected)
+Display:
+Dropdown of student list
+Include search field
+3. Submit Action
+When user clicks “Tạo”:
+Validate all required fields
+If valid → navigate to /roadmap
+4. Roadmap Page
+Build UI exactly based on provided Image 2
+Do NOT change:
+Content
+Layout structure
+Text
+5. Design System Compliance
+Ensure both:
+Modal (Create Roadmap)
+/roadmap page
+Follow exact same design system as /assignment-detail, including:
+Typography
+Colors
+Spacing
+Button styles
+Form elements
+Tooltip style
+Modal layout
+6. Constraints
+Do NOT modify any provided content or wording
+Do NOT introduce new fields or logic beyond the requirements
+Ensure consistent UI/UX across both entry points

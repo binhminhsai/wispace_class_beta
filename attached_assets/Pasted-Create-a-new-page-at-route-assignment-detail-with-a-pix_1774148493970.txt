@@ -1,0 +1,251 @@
+Create a new page at route **/assignment-detail** with a **pixel-perfect UI identical to the provided screenshot** (layout, spacing, typography, table structure, alignment, borders, and visual hierarchy).
+
+---
+
+## 🎨 STRICT COLOR SYSTEM (MANDATORY – NO EXCEPTIONS)
+
+Use ONLY the following color palette:
+
+```json
+{
+  "primary": "#183A68",
+  "secondary": "#FDB913",
+  "background": "#F8F9FA",
+  "surface": "#FFFFFF",
+  "neutral-grey": "#64748B",
+  "border-grey": "#E2E8F0",
+  "success": "#10B981",
+  "error": "#EF4444",
+  "warning": "#F59E0B",
+  "primary-container": "#F1F5F9",
+  "on-primary": "#FFFFFF"
+}
+```
+
+### Color Mapping:
+
+* Page background → `background`
+* Cards / sections → `surface`
+* Borders / dividers → `border-grey`
+* Titles / headings → `primary`
+* Secondary text → `neutral-grey`
+* Status:
+
+  * Đúng giờ → `success`
+  * Nộp muộn → `warning`
+
+👉 Do NOT use any other colors outside this palette
+👉 Icons can use slightly more vivid tones based on `primary` or `secondary` (but still consistent)
+
+---
+
+## 🧱 PAGE STRUCTURE
+
+### 1. Page Container
+
+* Centered layout
+* Max width ~1100–1200px
+* Background: `background`
+* Main content wrapped in a white card (`surface`) with subtle border
+
+---
+
+### 2. Title
+
+* Text: **“Chi tiết kết quả”**
+* Center aligned
+* Bold, large size
+* Color: `primary`
+
+---
+
+## 3. Top Summary Card
+
+### Header
+
+* Text: **“Lớp: Sáng thứ 2 - 4 - 6”**
+* Bold
+* Divider line below
+
+---
+
+### Info Grid (4 columns)
+
+Each column includes:
+
+* Icon (left)
+* Label (small, `neutral-grey`)
+* Value (bold, `primary`)
+
+#### Fields:
+
+1. Tên bài tập → “Bài tập tuần 10”
+2. Thời gian → **MUST include full date + time format**
+
+   * Example:
+     **“22:00 20/12/2026 - 22:00 23/12/2026”**
+3. Bài nộp → “28/30”
+4. Điểm trung bình → “7.6”
+
+---
+
+## ⭐ ICON REQUIREMENT (IMPORTANT)
+
+Each label MUST have an icon on the LEFT:
+
+* Tên bài tập → file/document icon
+* Thời gian → clock icon
+* Bài nộp → checklist/upload icon
+* Điểm trung bình → chart/star icon
+
+### Style:
+
+* Size: 16–18px
+* Aligned horizontally with label
+* Use subtle colored background (light `primary-container`)
+* Icon color can be:
+
+  * `primary` (default)
+  * or slightly highlighted using `secondary`
+
+---
+
+## 4. “Đề của bạn” Section
+
+* Section title: bold
+* Below: bordered box (rounded, soft background)
+
+Content:
+
+* “Task 2:” (bold)
+* Followed by full essay prompt (same as screenshot)
+* Use `neutral-grey` for text
+
+---
+
+## 5. Search + Actions Row
+
+### Left:
+
+* Search input
+
+  * Placeholder: “Tìm kiếm học viên...”
+  * Rounded border
+  * Border color: `border-grey`
+
+### Right:
+
+* Button: “Điểm cao đến thấp”
+* Button: “Trạng thái”
+
+👉 Style:
+
+* Outline buttons (NOT filled)
+* Border: `border-grey`
+* Hover: slightly darker background (`primary-container`)
+
+---
+
+## 6. Table
+
+### Column Titles (IMPORTANT RULE)
+
+👉 Only capitalize the first letter (NOT full uppercase)
+
+Columns:
+
+* Học viên
+* Đề
+* Ngày làm
+* Thời gian làm
+* Điểm
+* Trạng thái
+
+---
+
+### Table Styling
+
+* Header background: `primary-container`
+* Borders: `border-grey`
+* Padding & spacing giống ảnh
+* Row hover effect nhẹ
+
+---
+
+### Alignment:
+
+* Left: Học viên, Đề
+* Center: Ngày làm, Thời gian làm, Điểm, Trạng thái
+
+---
+
+### Sample Data (match screenshot)
+
+Include multiple rows (at least 8–10 rows), for example:
+
+* Nguyễn Văn Anh → 7.0 → Nộp muộn
+* Lê Mỹ Tiên → 8.5 → Đúng giờ
+* Trần Minh Hưng → 7.5 → Đúng giờ
+* Phạm Thị Lan → 8.0 → Đúng giờ
+* Đặng Văn Hùng → 6.5 → Nộp muộn
+* Hoàng Mỹ Linh → 9.0 → Đúng giờ
+* Vũ Hoàng Nam → 7.0 → Đúng giờ
+* Bùi Kim Chi → 8.0 → Đúng giờ
+* Đỗ Mạnh Cường → 7.5 → Đúng giờ
+
+---
+
+### Status UI
+
+* Use pill badges:
+
+  * Đúng giờ → green background (`success` light)
+  * Nộp muộn → orange background (`warning` light)
+
+---
+
+## 7. Pagination (REQUIRED)
+
+Place BELOW the table, centered.
+
+### Format:
+
+```
+<<   <   1/5   >   >>
+```
+
+### Behavior:
+
+* << → first page
+* < → previous
+* > → next
+* > > → last
+
+### Style:
+
+* Minimal buttons
+* Border: `border-grey`
+* Active page: highlight using `primary`
+
+---
+
+## ⚙️ FUNCTIONAL REQUIREMENTS
+
+* Search filters by student name
+* Sort button toggles score (descending)
+* Status filter works
+* Pagination works (mock logic acceptable)
+
+---
+
+## ❗ FINAL NOTES
+
+* Must match screenshot visually (spacing, proportions, alignment)
+* No reuse of old styles/colors
+* Clean dashboard UI
+* Consistent spacing system (8px grid)
+* Icons + text alignment must be pixel-perfect
+
+---
+
+If anything conflicts → PRIORITIZE matching the screenshot.

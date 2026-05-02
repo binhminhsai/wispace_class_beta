@@ -1,0 +1,230 @@
+Build a new page at route **/assignment_management** with a UI and interactions **identical to the provided design image** (layout, spacing, typography, colors, table structure, filters, pagination, etc.).
+
+### 🎨 Design System (MANDATORY – override any existing theme)
+
+Use EXACTLY this color palette (do not reuse current website colors):
+
+```json
+{
+  "primary": "#183A68",
+  "secondary": "#FDB913",
+  "background": "#F8F9FA",
+  "surface": "#FFFFFF",
+  "neutral-grey": "#64748B",
+  "border-grey": "#E2E8F0",
+  "success": "#10B981",
+  "error": "#EF4444",
+  "warning": "#F59E0B",
+  "primary-container": "#F1F5F9",
+  "on-primary": "#FFFFFF"
+}
+```
+
+---
+
+## 🔍 Filters & Controls (match layout exactly)
+
+### 1. Time Filter (left)
+
+Dropdown with options:
+
+* “7 ngày qua” (default)
+* “30 ngày qua”
+* “60 ngày qua”
+* “90 ngày qua”
+
+👉 This filter applies to **Ngày Tạo column**
+
+---
+
+### 2. Sort
+
+* “Mới nhất” (default)
+* “Cũ nhất”
+
+---
+
+### 3. Filters Row (right side)
+
+#### Lớp
+
+Options:
+
+* “Lớp 2 - 4 - 6”
+* “Lớp 3 - 5 - 7”
+* “Tất cả”
+
+---
+
+#### Loại bài (NEW – place BETWEEN “Lớp” and “Dạng đề”)
+
+Options:
+
+* “Bài tập”
+* “Bài thi”
+* “Tất cả” (default)
+
+---
+
+#### Dạng đề (rename from “Loại bài tập”)
+
+Options:
+
+* “Task 1”
+* “Task 2”
+* “Full Exam”
+* “Tất cả”
+
+---
+
+#### Trạng thái
+
+Options:
+
+* “Đã kết thúc”
+* “Đang diễn ra”
+* “Chưa bắt đầu”
+* “Tất cả”
+
+---
+
+## ➕ Button: “Tạo bài tập”
+
+* On click → open **EXACT SAME modal** used in `/class-progress`
+* ❗ DO NOT change anything in that modal (UI, fields, logic)
+
+---
+
+## 📊 Table Structure
+
+Columns (in order):
+
+1. Ngày Tạo
+2. Nội Dung
+3. Ngày Mở
+4. Hạn Nộp
+5. Bài Nộp
+6. **Thời gian làm bài (NEW – insert HERE)**
+7. Trạng Thái
+
+---
+
+## ⏱ Thời gian làm bài column
+
+Randomly assign one of:
+
+* “Không giới hạn”
+* “20 phút”
+* “30 phút”
+* “40 phút”
+* “60 phút”
+
+---
+
+## 📄 Existing Rows
+
+Keep the current 5 rows EXACTLY as they are.
+
+---
+
+## ➕ Add 5 MORE rows (use this data)
+
+### Row 6
+
+* Ngày Tạo: 20/11/2026
+* Nội dung: “Bar chart showing population growth in urban areas”
+* Subtitle: Task 1 - Bar Chart
+* Ngày Mở: 09:00 21/11/2026
+* Hạn Nộp: 23:59 28/11/2026
+* Bài Nộp: 18/30
+* Thời gian làm bài: 30 phút
+* Trạng thái: Đang diễn ra
+
+---
+
+### Row 7
+
+* Ngày Tạo: 21/11/2026
+* Nội dung: “Discuss advantages and disadvantages of online learning”
+* Subtitle: Task 2 - Advantage - Disadvantage
+* Ngày Mở: 10:00 22/11/2026
+* Hạn Nộp: 22:00 29/11/2026
+* Bài Nộp: 25/30
+* Thời gian làm bài: 40 phút
+* Trạng thái: Đang diễn ra
+
+---
+
+### Row 8
+
+* Ngày Tạo: 22/11/2026
+* Nội dung: “Full IELTS Mock Test - Academic Set 3”
+* Subtitle: Virtual Exam - Full Exam
+* Ngày Mở: 08:00 23/11/2026
+* Hạn Nộp: 21:00 30/11/2026
+* Bài Nộp: 30/30
+* Thời gian làm bài: 60 phút
+* Trạng thái: Đã kết thúc
+
+---
+
+### Row 9
+
+* Ngày Tạo: 23/11/2026
+* Nội dung: “Map comparison: City development over time”
+* Subtitle: Task 1 - Map
+* Ngày Mở: 14:00 24/11/2026
+* Hạn Nộp: 18:00 01/12/2026
+* Bài Nộp: 10/30
+* Thời gian làm bài: 20 phút
+* Trạng thái: Đang diễn ra
+
+---
+
+### Row 10
+
+* Ngày Tạo: 24/11/2026
+* Nội dung: “Problem-Solution essay on traffic congestion”
+* Subtitle: Task 2 - Problem - Solution
+* Ngày Mở: 08:30 25/11/2026
+* Hạn Nộp: 23:59 02/12/2026
+* Bài Nộp: 0/30
+* Thời gian làm bài: Không giới hạn
+* Trạng thái: Chưa bắt đầu
+
+---
+
+## 📊 Progress Bar (Bài Nộp column)
+
+* Use color:
+
+  * Green → completed/high progress
+  * Yellow → medium
+  * Grey → 0
+* Match visual style exactly from image
+
+---
+
+## 📄 Pagination
+
+* Show: « ‹ 1 / 5 › »
+* Display text: “HIỂN THỊ 10/145 BÀI TẬP”
+* Navigation buttons must work
+
+---
+
+## ⚙️ Behavior Requirements
+
+* Filters must work together (multi-filter)
+* Sorting updates table instantly
+* Responsive layout (same proportions as design)
+* Clicking a row → navigate to assignment detail page (reuse existing logic)
+
+---
+
+## ❗ IMPORTANT
+
+* Pixel-perfect UI matching the provided image
+* Do NOT reuse old styles
+* Do NOT change spacing or structure
+* Must feel like a real production dashboard

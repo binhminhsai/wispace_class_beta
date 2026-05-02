@@ -1,0 +1,49 @@
+Please implement the following UI and routing changes in the project:
+1. Header Navigation
+Add a new navigation button labeled "Exam Library" to the main header.
+When the user clicks this button, navigate them to the route: /exam-library.
+2. /exam-library Page Layout
+Create a new page at /exam-library with the following components:
+a. Tab Navigation
+Add three tabs at the top of the page:
+Task 1
+Task 2
+Full Exam
+Tabs should be switchable and show the corresponding content without page reload.
+b. Search Bar
+Add a search bar with placeholder text: "Search exams..."
+Typing in the bar should filter visible exams dynamically by test name or content.
+c. Filter Dropdowns
+For Task 1 and Task 2 tabs: add a dropdown filter for Question Type, with values pulled from the writing practice question types.
+For Full Exam tab: show a dropdown with fixed options: “Cambridge” and “Actual Test”.
+3. Exam Cards Display
+Display each test as a card. Each card includes:
+Test Name (e.g., CAM 18 – TEST 1)
+Tags (e.g., "Technology • Multiple Charts")
+Truncated question preview (2-line limit)
+Optional Image (for Task 1 and 2 cards)
+"Start Practice" button (see logic below)
+Info icon (i in a circle) in the top-right corner
+Hover Interaction:
+When hovering over a card:
+Reveal the full question text (replacing the ellipsis).
+Use smooth transition animation.
+Allow two styles:
+Tooltip-style display on hover OR
+Expand within the card (line-clamp removed on hover)
+For Full Exam Cards:
+Display both Task 1 and Task 2 previews.
+On hover:
+Hovering over Task 1 section should reveal Task 1 question.
+Hovering over Task 2 section reveals Task 2 question.
+Only text appears — no image needed.
+4. Info Icon Popup
+Add an "i" icon (info circle) on the top-right of each card.
+When clicked:
+Show a popup/modal with the full content of the question (for Task or Full Exam).
+Include a "Start Practice" button in the popup.
+5. Start Practice Navigation
+When Task 1 or Task 2 cards are clicked:
+Redirect to their corresponding Writing Practice page.
+When Full Exam cards are clicked:
+Redirect to the Virtual Exam page.

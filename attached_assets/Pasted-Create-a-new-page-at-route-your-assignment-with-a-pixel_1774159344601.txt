@@ -1,0 +1,196 @@
+Create a new page at route **/your-assignment** with a **pixel-perfect UI identical to the provided wireframe** (layout, spacing, typography, table, filters, popup behavior).
+
+---
+
+## 🎨 STRICT COLOR SYSTEM (MANDATORY)
+
+Use ONLY this palette:
+
+```json
+{
+  "primary": "#183A68",
+  "secondary": "#FDB913",
+  "background": "#F8F9FA",
+  "surface": "#FFFFFF",
+  "neutral-grey": "#64748B",
+  "border-grey": "#E2E8F0",
+  "success": "#10B981",
+  "error": "#EF4444",
+  "warning": "#F59E0B",
+  "primary-container": "#F1F5F9",
+  "on-primary": "#FFFFFF"
+}
+```
+
+### Color Mapping:
+
+* Page background → `background`
+* Cards → `surface`
+* Borders → `border-grey`
+* Titles → `primary`
+* Secondary text → `neutral-grey`
+
+---
+
+## 🧱 HEADER SECTION
+
+Display a top summary card with the following items:
+
+Each item MUST include an icon on the LEFT:
+
+* Giáo viên → user/teacher icon
+* Thời gian lớp → calendar/clock icon
+* Mục tiêu → target/goal icon
+* Bài tập đã nhận → document/list icon
+* Bài thi đã nhận → exam/check icon
+
+### Style:
+
+* Icon size: 20–24px
+* Icon background: `primary-container`
+* Icon color: `primary` or `secondary`
+* Layout: horizontal grid (5 items)
+
+---
+
+## 🔍 FILTERS
+
+### 1. Filter “Loại”
+
+Options:
+
+* “Bài tập”
+* “Bài thi”
+* “Tất cả” (default)
+
+---
+
+### 2. Filter “Trạng thái”
+
+Options:
+
+* “Đã nộp”
+* “Chưa làm”
+* “Nộp muộn”
+* “Quá hạn”
+* “Tất cả” (default)
+
+---
+
+## 📊 TABLE
+
+### Columns:
+
+* Tên
+* Loại
+* Ngày mở (date + time)
+* Hạn nộp (date + time)
+* Điểm
+* Trạng thái
+
+---
+
+### ⚠️ Special Rules
+
+* If status = **“Chưa làm”** OR **“Quá hạn”**
+  → Điểm = `"-"`
+
+---
+
+### 🎯 Sample Data (10 rows – USE EXACTLY)
+
+1. Writing Task 1 - Line Graph | Bài tập | 08:00 20/12/2026 | 23:59 23/12/2026 | 7.5 | Đã nộp
+2. Writing Task 2 - Opinion | Bài tập | 09:00 21/12/2026 | 22:00 24/12/2026 | 8.0 | Đã nộp
+3. Full IELTS Test 1 | Bài thi | 08:00 22/12/2026 | 21:00 25/12/2026 | - | Chưa làm
+4. Writing Task 1 - Bar Chart | Bài tập | 10:00 23/12/2026 | 22:00 26/12/2026 | 6.5 | Nộp muộn
+5. Writing Task 2 - Discussion | Bài tập | 14:00 24/12/2026 | 23:59 27/12/2026 | - | Quá hạn
+6. Full IELTS Test 2 | Bài thi | 08:30 25/12/2026 | 21:30 28/12/2026 | 7.0 | Đã nộp
+7. Writing Task 1 - Pie Chart | Bài tập | 09:15 26/12/2026 | 22:15 29/12/2026 | 8.5 | Đã nộp
+8. Writing Task 2 - Problem Solution | Bài tập | 08:45 27/12/2026 | 23:59 30/12/2026 | - | Chưa làm
+9. Full IELTS Test 3 | Bài thi | 07:30 28/12/2026 | 20:30 31/12/2026 | 6.0 | Nộp muộn
+10. Writing Task 2 - Advantage Disadvantage | Bài tập | 10:30 29/12/2026 | 23:00 01/01/2027 | - | Quá hạn
+
+---
+
+## 🧾 ROW CLICK → POPUP
+
+When user clicks ANY row → show a modal popup.
+
+---
+
+## 📌 POPUP CONTENT
+
+### 1. Đề
+
+#### If Loại = “Bài thi”
+
+Show:
+
+```
+Bạn không thể xem trước nội dung đề Writing
+```
+
+---
+
+#### If Loại = “Bài tập”
+
+Show actual đề content
+
+---
+
+#### If Task 1:
+
+* Include **image illustration**
+
+---
+
+#### If Full Exam:
+
+* Show BOTH:
+
+  * Task 1
+  * Task 2
+
+---
+
+### 2. Lưu ý từ giáo viên
+
+Randomly show ONE of:
+
+* “Làm đề bài được nhận và áp dụng công thức PEER như đã hướng dẫn”
+* “Không có lưu ý từ giáo viên”
+
+---
+
+## ▶️ ACTION BUTTON
+
+Button: **“Làm bài”**
+
+### Navigation logic:
+
+* Task 1 → `/writing-task-1`
+* Task 2 → `/writing-task-2`
+* Full Exam → `/virtual-exam`
+
+---
+
+## ⚙️ INTERACTION
+
+* Filters must work (Loại + Trạng thái)
+* Clicking row opens popup
+* Popup must be centered, with overlay
+* Table hover effect
+
+---
+
+## ❗ FINAL REQUIREMENTS
+
+* Pixel-perfect match with wireframe
+* Clean spacing (8px system)
+* No external colors
+* Icons must be consistent
+* UI must feel like a real production dashboard
+
+---
+
+If anything conflicts → prioritize matching the wireframe exactly.

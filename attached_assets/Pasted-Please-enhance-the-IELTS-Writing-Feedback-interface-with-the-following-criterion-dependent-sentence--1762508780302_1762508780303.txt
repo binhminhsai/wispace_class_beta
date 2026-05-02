@@ -1,0 +1,31 @@
+Please enhance the IELTS Writing Feedback interface with the following criterion-dependent sentence highlighting logic:
+1. ✨ Criterion-Specific Highlighting in Essay View
+For each assessment criterion (Task Response, Coherence & Cohesion, Lexical Resource, Grammar & Accuracy), different sets of sentences in the essay will be highlighted.
+✅ When a user selects a criterion tab, only the highlighted sentences relevant to that criterion should be shown in the essay area.
+All other sentence highlights (from other criteria) should be hidden on tab switch.
+2. 🧩 Mapped Feedback Cards in Detailed Feedback Section
+Each highlighted sentence is linked to a specific feedback card in the “Detailed Feedback” section of the selected criterion.
+✅ When a user clicks on a highlighted sentence, the corresponding card in "Detailed Feedback" should:
+Scroll into view (if not already visible)
+Be visually highlighted (e.g. border glow, background pulse, etc.)
+✅ When a user clicks on a feedback card, the corresponding sentence in the essay should:
+Be visually emphasized (e.g. bold border or fade-in effect)
+Optionally scroll into view inside the essay box
+Use a consistent data-feedback-id or similar key for two-way binding between essay highlights and feedback cards.
+3. 🎨 Highlight Style Guidelines
+Each criterion tab can use a distinct highlight color for its feedback sentences, such as:
+Task Response: Light teal (#c6f1ee)
+Coherence & Cohesion: Light blue
+Lexical Resource: Light purple
+Grammar & Accuracy: Light yellow
+The highlighting effect should be subtle (e.g. background color + light border), not distracting.
+4. 🔧 Technical Notes (if using React or Vue)
+Consider storing highlightedSentences as a dictionary keyed by criterion:
+{
+  'taskResponse': [{ id: 's1', text: '...', feedbackId: 'f1' }, ...],
+  'coherenceCohesion': [...],
+  ...
+}
+On tab change, dynamically update the highlights rendered in the essay.
+Use scrollIntoView({ behavior: 'smooth' }) for UI transitions.
+DO NOT CHANGE the overall design and structure of the IELTS Writing Feedback interface. Only update the highlights function

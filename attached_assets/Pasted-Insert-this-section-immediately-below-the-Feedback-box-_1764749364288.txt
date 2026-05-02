@@ -1,0 +1,18 @@
+Insert this section immediately below the Feedback box (after the AI’s score explanation), and directly above the buttons: “Try Again”, “Next Practice”, and “My Progress Tracking.”
+Layout:
+Display the original user essay and the AI-upgraded version side-by-side in two scrollable boxes, within a clean, visually balanced split-view layout.
+The left box should be titled:
+📝 Your Essay (7.5)
+and contain the user's original writing:
+Today, technology is very popular in our life. But people have different ideas about how technology affect our communication. Some think it makes us more sociable, others think it makes us less. This essay will talk about both sides.
+On the one hand, technology can help people to be more sociable. For example, with social media like Facebook or Instagram, we can talk to friends from many very easy. Also, we can see their photos and know about their life. Also, we can make new friends online from different countries. This is a good way to be more open and connect with many people.
+On the other hand, technology can make people less sociable. Many people, especially young people, spend too much time on their phones. They always look at their screen and do not talk to people around them. For example, in a family, everyone is on their own device and they don't have real conversation. This can make relationships become weak.
+In my opinion, I think technology can make us less sociable in real life. Because when we use technology too much, we might forget how to talk to people face-to-face. This is not good for our social skills. We should use technology in a smart way and remember to spend time with family and friends in person.
+In conclusion, technology has both good and bad effects on our social life. But I believe we should not let it control our life and remember to communicate in real life.
+The right box should be titled:
+✨ AI Essay (8.0+)
+and contain the upgraded version (you can copy the AI-written Band 8.0+ essay from your previous message here).
+Functionality Requirements:
+Both boxes should be scrollable if content exceeds height limits.
+Display character or word count at the bottom of each box if possible.
+Optionally include a toggle at the top to switch to "Highlight Differences" mode (gray out unchanged parts, highlight upgraded phrases).

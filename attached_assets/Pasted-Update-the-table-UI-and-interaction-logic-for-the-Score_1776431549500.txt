@@ -1,0 +1,63 @@
+Update the table UI and interaction logic for the “Score” column and grading flow with the following requirements:
+1. Score Column Layout
+Keep only one column named “Điểm”.
+Each cell displays two scores inline (same row):
+Teacher score (GV) in green (#17B26A), semi-bold
+AI score (AI) in orange (#F79009), normal weight
+Format:
+GV_score • AI_score
+Examples:
+8.5 • 8.0 → both available
+- • 8.0 → teacher score missing
+AI score is always present
+2. Legend (Top-right, above table header)
+Add a right-aligned legend above the table header row
+Content:
+🟢 GV (Điểm giáo viên)
+🟠 AI (Điểm AI)
+Keep it compact and visually subtle
+3. Hover Tooltip (Score Cell)
+On hover over any “Score” cell, show a tooltip:
+Điểm giáo viên: {GV_score hoặc "-"}
+Điểm AI: {AI_score}
+Tooltip should be consistent, readable, and appear quickly
+4. Click Behavior
+Case A: Teacher score already exists
+Clicking anywhere on the row → navigate directly to “Trang chấm bài và phản hồi”
+Case B: Teacher score is missing (-)
+Clicking the row → show a modal popup
+5. Modal Popup (Grading Method Selection)
+Content:
+Title:
+“Bạn muốn chấm bài viết này theo hình thức nào?”
+Warning (in red):
+“Lưu ý: Bạn chỉ có thể lựa chọn 1 hình thức chấm. Sau khi chọn, bạn sẽ không thể thay đổi hoặc chọn thêm hình thức chấm khác cho bài viết này.”
+Options (2 cards/buttons):
+Option 1:
+Title: “Sửa bài chấm của AI”
+Border + highlight color: orange (#F79009)
+Description:
+“Bạn sẽ được xem bài chấm từ AI và sửa trực tiếp vào nội dung chấm.”
+Option 2:
+Title: “Tự chấm”
+Border + highlight color: green (#17B26A)
+Description:
+“Bạn sẽ tự chấm mà không xem kết quả từ AI, hình thức này giúp bạn không bị ảnh hưởng bởi ý kiến của AI.”
+6. Modal Interaction
+Clicking either option:
+Close modal
+Navigate to “Trang chấm bài và phản hồi”
+Pass selected grading method as a parameter:
+"ai_edit" for “Sửa bài chấm của AI”
+"manual" for “Tự chấm”
+7. Additional Notes
+Modal should:
+Be centered
+Match the provided design (rounded corners, colored borders)
+Have clear visual hierarchy
+Keep UI clean and easy to scan
+Do not increase table width
+8. Edge Cases
+Teacher score = null → display as -
+AI score always exists → no fallback needed
+Prevent multiple modal triggers on rapid clicks

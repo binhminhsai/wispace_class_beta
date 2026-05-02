@@ -1,0 +1,33 @@
+Please update the IELTS Writing Feedback interface with the following adjustments based on the attached screenshots and layout logic:
+1. 🎯 Fix tab button alignment (Task Response, Coherence & Cohesion, etc.)
+The highlight bar or background (#1fb2aa) for the selected tab is currently misaligned:
+For shorter tab names like Task Response, there's excess spacing.
+For longer tab names like Coherence & Cohesion, the highlight is too tight.
+✅ Fix:
+Ensure consistent padding and width auto-adjustment for all tab labels.
+The highlight bar should match the text width + consistent padding (e.g., 12px horizontal).
+Consider using inline-flex, padding-inline, and a consistent border-radius.
+2. 🧭 Reposition “Your Essay” header
+Currently, the "Your Essay" heading is inside the white bordered box.
+✅ Fix:
+Move the "Your Essay" heading outside of the bordered container, so that it aligns horizontally with the "Feedback" heading on the right.
+Ensure both titles are on the same row using a flex or grid layout.
+Apply consistent font-size, weight, and spacing for visual balance.
+3. 🗑️ Remove Grammar Checker module
+Completely remove the current "Grammar Checker" section if it still exists in the UI or logic.
+Delete both the UI component and any related processing logic or states.
+4. 💬 Improve icon styling in feedback sections
+The current icons (e.g. checkmark for Strengths, pin for Detailed Feedback) are too realistic / hard-edged.
+✅ Fix:
+Replace these icons with modern, animated-feel or outline-style SVG icons (e.g., from Phosphor Icons, Heroicons, or Lucide).
+Use:
+📌 pin-outline or info-circle for Detailed Feedback
+✅ sparkle-check, thumbs-up for Strengths
+⚠️ alert-circle, warning-octagon for Areas for Improvement
+🎯 target, bullseye for Reason for band
+Ensure all icons:
+Have consistent line width and visual size
+Are visually aligned with titles (e.g., flex items-center gap-2)
+Use colors consistent with each section (e.g., green for Strengths, yellow/orange for Issues, blue for Details)
+5. 🔄 Optional enhancement
+If possible, please ensure tab transitions and feedback section animations are smooth (fade-in/out or slide-in) to enhance UX.

@@ -1,0 +1,119 @@
+Update the existing **/assignment-detail** page to match the design EXACTLY, with the following additional requirements and improvements:
+
+---
+
+## 🛠️ UI UPDATES (IMPORTANT)
+
+### 1. Fix “Thời gian” Content
+
+* Replace current value with FULL datetime format:
+
+```
+22:00 20/12/2026 - 22:00 23/12/2026
+```
+
+* Must display **both time + date** (not just date)
+* Keep same typography hierarchy (label nhỏ, value đậm)
+
+---
+
+## 🎨 2. Improve Icons (VERY IMPORTANT)
+
+### Requirements:
+
+* Increase icon size from ~16px → **20–24px**
+* Place icons inside a **rounded square background**
+* Use color to make them stand out more
+
+### Suggested styling:
+
+* Background: `primary-container`
+* Icon colors:
+
+  * Tên bài tập → `primary`
+  * Thời gian → `secondary`
+  * Bài nộp → `primary`
+  * Điểm trung bình → `secondary`
+
+👉 Icons must feel more “alive” and visible (not grey/dull like before)
+
+---
+
+## 🔙 3. Add Navigation Buttons
+
+### Top-left: “Trở lại”
+
+* Position: top-left of page (same row as title or slightly above card)
+* Style: outline button
+* On click:
+
+```js
+navigate("/assignment_management")
+```
+
+---
+
+### Top-right: “Đến lớp”
+
+* Position: top-right
+* Style: outline or subtle primary button
+* On click:
+
+```js
+navigate("/class-progress")
+```
+
+---
+
+### Layout note:
+
+* Use a flex container:
+
+```jsx
+<div className="flex justify-between items-center">
+```
+
+* Left → “Trở lại”
+* Center → Title “Chi tiết kết quả”
+* Right → “Đến lớp”
+
+---
+
+## 🧱 4. Maintain Existing Structure
+
+* Keep the 4 info blocks (Tên bài tập, Thời gian, Bài nộp, Điểm trung bình)
+* Keep table, filters, search, pagination unchanged
+* Keep spacing and layout pixel-perfect
+
+---
+
+## ➕ 5. Update /assignment_management Page
+
+### Add Title:
+
+* Add **H1 heading** at top:
+
+```
+Quản lý bài tập
+```
+
+### Style:
+
+* Font size: large (similar to “Chi tiết kết quả”)
+* Bold
+* Color: `primary`
+* Margin-bottom: 16–24px
+
+---
+
+## ❗ FINAL REQUIREMENTS
+
+* Do NOT break existing layout
+* Keep pixel-perfect spacing
+* Follow color system strictly
+* Improve visual hierarchy (icons + navigation)
+* Navigation must work correctly
+
+---
+
+If anything conflicts → prioritize matching the provided UI and these instructions.

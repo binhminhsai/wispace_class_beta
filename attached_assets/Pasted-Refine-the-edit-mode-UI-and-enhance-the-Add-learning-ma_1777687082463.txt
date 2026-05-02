@@ -1,0 +1,60 @@
+Refine the edit mode UI and enhance the “Add learning material” feature on the /roadmap page. Follow the existing design system and do not modify unrelated components.
+1. Edit Mode – “Mục đích” Field
+Currently, the “Mục đích” textarea is too small and constrained
+Update it so that:
+Its size (height and width) is equal to the “Tổng quan nội dung” field
+It supports comfortable multi-line editing without excessive scrolling
+Maintain consistent padding, border, and typography with other inputs
+2. Focus Ring Adjustment
+The yellow focus ring on the right-side cards is currently too strong
+Reduce the border intensity:
+Use a lighter yellow tone OR reduce opacity
+Ensure it is still visible but more subtle and aligned with the design system
+3. “Thêm tài liệu học tập” Feature
+3.1 Dropdown Options
+When user clicks “Thêm tài liệu học tập”, show a dropdown with 2 options:
+“Từ máy tôi”
+“Tài liệu có sẵn”
+3.2 Option 1 – “Từ máy tôi”
+Keep current behavior:
+Allow user to upload file from local machine
+3.3 Option 2 – “Tài liệu có sẵn”
+Open a Large Modal with 2 Sections
+LEFT SIDE – Material List
+Display a list of available learning materials
+Each row includes:
+Material name (top-left)
+Material type (below name):
+Randomly assign: “Video” or “Tự luận”
+On the right side (vertically stacked buttons):
+“Dùng”
+“Xem trước”
+RIGHT SIDE – Preview Panel
+Default state:
+Empty panel with title:
+“Xem trước tài liệu”
+When user clicks “Xem trước”:
+Display preview content based on material type:
+If type = “Video”
+Show a video-style preview UI (thumbnail/player layout)
+If type = “Tự luận”
+Show a sample English essay
+Use this sample content:
+The rapid growth of urban populations has led to increased traffic congestion and pollution in many cities worldwide. This essay will discuss the main causes of these problems and suggest possible solutions.
+
+One major cause of traffic congestion is the increasing number of private vehicles. As incomes rise, more people can afford cars, leading to overcrowded roads. In addition, public transportation systems in many cities are underdeveloped, making private transport the preferred choice. This contributes not only to congestion but also to higher levels of air pollution.
+
+Another contributing factor is poor urban planning. Many cities were not designed to accommodate such large populations, resulting in inefficient road networks and limited infrastructure. Consequently, traffic jams become more frequent, especially during peak hours.
+
+To address these issues, governments should invest in improving public transportation systems, making them more accessible and efficient. Encouraging the use of bicycles and implementing car-free zones in city centers can also help reduce traffic. Furthermore, better urban planning is essential to ensure sustainable development in the long term.
+
+In conclusion, traffic congestion and pollution are caused by a combination of increased vehicle usage and inadequate infrastructure. By promoting public transport and improving city planning, these problems can be effectively mitigated.
+Actions
+“Dùng” button:
+Add the selected material into the current chunk
+“Xem trước” button:
+Render preview content in the right panel
+4. Constraints
+Do NOT:
+Change existing layout outside this scope
+Modify content structure already defined

@@ -1,0 +1,58 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> tsx server/index.ts
+
+[1G[0K⠙[1G[0K2:19:45 PM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 18 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m2:58:37 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/create-roadmap-modal.tsx, /src/index.css?v=L8416RIHPLfJjGoSKYjCL[22m
+[2m2:58:39 PM[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/components/create-roadmap-modal.tsx[22m Could not Fast Refresh (new export)
+[2m2:58:39 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css?v=L8416RIHPLfJjGoSKYjCL, /src/pages/progress-tracking.tsx, /src/pages/class-progress.tsx[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:00:44 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/roadmap.tsx, /src/index.css?v=L8416RIHPLfJjGoSKYjCL[22m
